@@ -1,0 +1,18 @@
+{
+  "adapters": [],
+  "domains": [
+    "content",
+    "interface"
+  ],
+  "files": {
+    "core.md": "66203d3c9cd568e270485f39d954f2ffef4d1f9d0c312056c13493ea0127f0c0",
+    "domains/content.md": "864330d0b67e8d3451a7c92c781b28f90650e4ec85037a322c748216dc3aabb6",
+    "domains/interface.md": "d1deeeb96b267eb65253e7fb06e37fca33560f1d4e397195b7af437b0038a0dc",
+    "review.md": "38472946d2263809a20496ee6f7583657b03ceb90d0c52352506482a4356b976",
+    "workflows/diagnose/SKILL.md": "056ac0e6f771551cbfdfba79e280469e10b5a45a1161b5806c8d1007ca1c7e97",
+    "workflows/verify/SKILL.md": "3bf8b5022bb2e01bfd78424b9ed857d5eb47b3a7c3a992e19c6d1ff7d2464dd1"
+  },
+  "primary": "claude",
+  "schema": 1,
+  "version": "1.1.0"
+}
